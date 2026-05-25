@@ -1,0 +1,242 @@
+{
+  "ASSIST2009": {
+    "BKT": {
+      "overall_auc": 0.7402390963727179,
+      "gaps": {
+        "activity": 0.1515108568679996,
+        "performance": 0.1522137740653483,
+        "speed": 0.13982456140350874,
+        "retry": 0.1143893349689602
+      },
+      "p_values": {
+        "activity": 0.034,
+        "performance": 0.026,
+        "speed": 0.012,
+        "retry": 0.096
+      }
+    },
+    "DKT-LSTM": {
+      "mean_auc": 0.8432908855012624,
+      "mean_gaps": {
+        "activity": 0.05941860091643678,
+        "performance": 0.0752405225958831,
+        "speed": 0.0851402920858532,
+        "retry": 0.06126291889095077
+      },
+      "std_gaps": {
+        "activity": 0.01836742462632933,
+        "performance": 0.028830964463859472,
+        "speed": 0.02615803912513124,
+        "retry": 0.010737876706199235
+      },
+      "sig_folds": {
+        "activity": 1,
+        "performance": 1,
+        "speed": 2,
+        "retry": 1
+      }
+    },
+    "AKT": {
+      "mean_auc": 0.8355454724569095,
+      "mean_gaps": {
+        "activity": 0.06356061162680042,
+        "performance": 0.0703932852908326,
+        "speed": 0.07722501809962108,
+        "retry": 0.06281981858109745
+      },
+      "std_gaps": {
+        "activity": 0.021348484991448723,
+        "performance": 0.02669924029160436,
+        "speed": 0.021528113468513084,
+        "retry": 0.014717991863407326
+      },
+      "sig_folds": {
+        "activity": 2,
+        "performance": 1,
+        "speed": 2,
+        "retry": 1
+      }
+    },
+    "LPKT": {
+      "mean_auc": 0.8496177450517376,
+      "mean_gaps": {
+        "activity": 0.04258113384558708,
+        "performance": 0.08901266262678664,
+        "speed": 0.07353643473171248,
+        "retry": 0.05678034653341124
+      },
+      "std_gaps": {
+        "activity": 0.01816485476842246,
+        "performance": 0.0316696545390633,
+        "speed": 0.030657481576912126,
+        "retry": 0.015329029324972845
+      },
+      "sig_folds": {
+        "activity": 1,
+        "performance": 4,
+        "speed": 2,
+        "retry": 0
+      }
+    }
+  },
+  "junyi": {
+    "BKT": {
+      "overall_auc": 0.6330975506163901,
+      "gaps": {
+        "activity": 0.035229866802618526,
+        "performance": 0.053621951728349715,
+        "speed": 0.11818168873060408,
+        "retry": 0.02577576726735098
+      },
+      "p_values": {
+        "activity": 0.572,
+        "performance": 0.256,
+        "speed": 0.012,
+        "retry": 0.602
+      }
+    },
+    "DKT-LSTM": {
+      "mean_auc": 0.7902476881583437,
+      "mean_gaps": {
+        "activity": 0.06369642011562507,
+        "performance": 0.04166164663346002,
+        "speed": 0.04111510001877579,
+        "retry": 0.0344013613921522
+      },
+      "std_gaps": {
+        "activity": 0.028308236536313796,
+        "performance": 0.009392436111686785,
+        "speed": 0.014948915075944669,
+        "retry": 0.014598018323447348
+      },
+      "sig_folds": {
+        "activity": 3,
+        "performance": 1,
+        "speed": 2,
+        "retry": 1
+      }
+    },
+    "AKT": {
+      "mean_auc": 0.7797265976032968,
+      "mean_gaps": {
+        "activity": 0.06862754915487952,
+        "performance": 0.05005164859408333,
+        "speed": 0.04037443522313633,
+        "retry": 0.02971497428955372
+      },
+      "std_gaps": {
+        "activity": 0.02527091548691609,
+        "performance": 0.016383948458594984,
+        "speed": 0.02087593511707979,
+        "retry": 0.010941861791996408
+      },
+      "sig_folds": {
+        "activity": 3,
+        "performance": 1,
+        "speed": 2,
+        "retry": 0
+      }
+    },
+    "LPKT": {
+      "mean_auc": 0.7966520131989429,
+      "mean_gaps": {
+        "activity": 0.059844447235520626,
+        "performance": 0.03601206019195806,
+        "speed": 0.040819872857094784,
+        "retry": 0.03710281210342836
+      },
+      "std_gaps": {
+        "activity": 0.020096505714463506,
+        "performance": 0.004941625902854448,
+        "speed": 0.013151858003512071,
+        "retry": 0.013820708179671105
+      },
+      "sig_folds": {
+        "activity": 3,
+        "performance": 0,
+        "speed": 1,
+        "retry": 1
+      }
+    }
+  },
+  "EdNet": {
+    "BKT": {
+      "overall_auc": 0.5610208174607143,
+      "gaps": {
+        "activity": 0.06125853313353313,
+        "performance": 0.13129717258512524,
+        "speed": 0.09254535658475438,
+        "retry": 0.0
+      },
+      "p_values": {
+        "activity": 0.378,
+        "performance": 0.06,
+        "speed": 0.164,
+        "retry": 1.0
+      }
+    },
+    "DKT-LSTM": {
+      "mean_auc": 0.7205352692083439,
+      "mean_gaps": {
+        "activity": 0.07283065943408633,
+        "performance": 0.10885553948657767,
+        "speed": 0.08070288856459355,
+        "retry": 0.0
+      },
+      "std_gaps": {
+        "activity": 0.03007687850183761,
+        "performance": 0.03201567795754964,
+        "speed": 0.016293158816779073,
+        "retry": 0.0
+      },
+      "sig_folds": {
+        "activity": 1,
+        "performance": 3,
+        "speed": 1,
+        "retry": 0
+      }
+    },
+    "AKT": {
+      "mean_auc": 0.7141886849972693,
+      "mean_gaps": {
+        "activity": 0.08109996194626941,
+        "performance": 0.10088093528019988,
+        "speed": 0.07424033794893328,
+        "retry": 0.0
+      },
+      "std_gaps": {
+        "activity": 0.03737949252585132,
+        "performance": 0.03903284625813681,
+        "speed": 0.026133540517545583,
+        "retry": 0.0
+      },
+      "sig_folds": {
+        "activity": 2,
+        "performance": 2,
+        "speed": 1,
+        "retry": 0
+      }
+    },
+    "LPKT": {
+      "mean_auc": 0.7243331363423554,
+      "mean_gaps": {
+        "activity": 0.09414404290563796,
+        "performance": 0.11910279612602062,
+        "speed": 0.07363170922550408,
+        "retry": 0.0
+      },
+      "std_gaps": {
+        "activity": 0.03105275810421159,
+        "performance": 0.03717284898180218,
+        "speed": 0.01183239283260438,
+        "retry": 0.0
+      },
+      "sig_folds": {
+        "activity": 1,
+        "performance": 3,
+        "speed": 0,
+        "retry": 0
+      }
+    }
+  }
+}

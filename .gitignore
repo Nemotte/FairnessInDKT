@@ -1,0 +1,45 @@
+# Data (too large for git, download separately)
+Datasets/
+
+# Research docs (optional reference)
+docs/
+
+# Paper drafts (not for public repo)
+paper/
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+*.egg
+dist/
+build/
+wheels/
+.venv/
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Claude Code
+.claude/

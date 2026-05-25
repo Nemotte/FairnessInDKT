@@ -1,0 +1,1403 @@
+{
+  "ASSIST2009": {
+    "dataset": "ASSIST2009",
+    "h1_label_variance": {
+      "activity": {
+        "Q1": {
+          "p": 0.6544741998693664,
+          "bernoulli_variance": 0.22613772157471904,
+          "n_students": 924,
+          "n_responses": 6124
+        },
+        "Q2": {
+          "p": 0.6309114359415305,
+          "bernoulli_variance": 0.23286219593972654,
+          "n_students": 636,
+          "n_responses": 9304
+        },
+        "Q3": {
+          "p": 0.5967631638933212,
+          "bernoulli_variance": 0.24063689011335426,
+          "n_students": 771,
+          "n_responses": 21935
+        },
+        "Q4": {
+          "p": 0.5865608296485714,
+          "bernoulli_variance": 0.242507222770551,
+          "n_students": 780,
+          "n_responses": 56313
+        },
+        "Q5": {
+          "p": 0.7142677148100468,
+          "bernoulli_variance": 0.20408934639008044,
+          "n_students": 773,
+          "n_responses": 365090
+        }
+      },
+      "performance": {
+        "Q1": {
+          "p": 0.27762285095437933,
+          "bernoulli_variance": 0.2005484035823418,
+          "n_students": 777,
+          "n_responses": 36935
+        },
+        "Q2": {
+          "p": 0.5296488198042603,
+          "bernoulli_variance": 0.2491209474842145,
+          "n_students": 795,
+          "n_responses": 76428
+        },
+        "Q3": {
+          "p": 0.6661885689543191,
+          "bernoulli_variance": 0.22238135954891552,
+          "n_students": 758,
+          "n_responses": 110856
+        },
+        "Q4": {
+          "p": 0.7776999258909923,
+          "bernoulli_variance": 0.17288275116013735,
+          "n_students": 777,
+          "n_responses": 148430
+        },
+        "Q5": {
+          "p": 0.8912525982094128,
+          "bernoulli_variance": 0.09692140439438376,
+          "n_students": 777,
+          "n_responses": 86117
+        }
+      },
+      "speed": {
+        "Q1": {
+          "p": 0.6087140577680811,
+          "bernoulli_variance": 0.23818125364359832,
+          "n_students": 777,
+          "n_responses": 61418
+        },
+        "Q2": {
+          "p": 0.6534686971235194,
+          "bernoulli_variance": 0.22644735900320948,
+          "n_students": 777,
+          "n_responses": 73875
+        },
+        "Q3": {
+          "p": 0.686977176494888,
+          "bernoulli_variance": 0.21503953546999952,
+          "n_students": 776,
+          "n_responses": 106513
+        },
+        "Q4": {
+          "p": 0.7230451742009114,
+          "bernoulli_variance": 0.2002508502656851,
+          "n_students": 777,
+          "n_responses": 127927
+        },
+        "Q5": {
+          "p": 0.7350195994743522,
+          "bernoulli_variance": 0.19476578786291504,
+          "n_students": 777,
+          "n_responses": 89033
+        }
+      },
+      "retry": {
+        "0": {
+          "p": 0.8210301227222015,
+          "bernoulli_variance": 0.14693966030496822,
+          "n_students": 607,
+          "n_responses": 10756
+        },
+        "1": {
+          "p": 0.8199318028626937,
+          "bernoulli_variance": 0.14764364151702647,
+          "n_students": 491,
+          "n_responses": 50442
+        },
+        "2-3": {
+          "p": 0.7331567602274812,
+          "bernoulli_variance": 0.19563792516022482,
+          "n_students": 779,
+          "n_responses": 87216
+        },
+        "4+": {
+          "p": 0.6529295767386709,
+          "bernoulli_variance": 0.22661254455853097,
+          "n_students": 2007,
+          "n_responses": 310352
+        }
+      }
+    },
+    "h2_information_content": {
+      "activity": {
+        "Q1": {
+          "mean_seq_len": 6.627705627705628,
+          "median_seq_len": 6.0,
+          "mean_entropy": 0.6183447462744678,
+          "mean_transition_entropy": 0.6694527680849516,
+          "n": 924
+        },
+        "Q2": {
+          "mean_seq_len": 14.628930817610064,
+          "median_seq_len": 14.0,
+          "mean_entropy": 0.7132399453235897,
+          "mean_transition_entropy": 1.1695730486007474,
+          "n": 636
+        },
+        "Q3": {
+          "mean_seq_len": 28.45006485084306,
+          "median_seq_len": 28.0,
+          "mean_entropy": 0.7893636294217521,
+          "mean_transition_entropy": 1.456105133276049,
+          "n": 771
+        },
+        "Q4": {
+          "mean_seq_len": 72.19615384615385,
+          "median_seq_len": 67.0,
+          "mean_entropy": 0.8597011287327477,
+          "mean_transition_entropy": 1.6312102804787114,
+          "n": 780
+        },
+        "Q5": {
+          "mean_seq_len": 472.3027166882277,
+          "median_seq_len": 274.0,
+          "mean_entropy": 0.7981344675086383,
+          "mean_transition_entropy": 1.4509971155012595,
+          "n": 773
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_seq_len": 47.53539253539253,
+          "median_seq_len": 22.0,
+          "mean_entropy": 0.7093639237918067,
+          "mean_transition_entropy": 1.1564472343229686,
+          "n": 777
+        },
+        "Q2": {
+          "mean_seq_len": 96.13584905660377,
+          "median_seq_len": 35.0,
+          "mean_entropy": 0.9905752085424447,
+          "mean_transition_entropy": 1.710592707303919,
+          "n": 795
+        },
+        "Q3": {
+          "mean_seq_len": 146.24802110817942,
+          "median_seq_len": 39.0,
+          "mean_entropy": 0.9141133715925213,
+          "mean_transition_entropy": 1.5793071126102394,
+          "n": 758
+        },
+        "Q4": {
+          "mean_seq_len": 191.02960102960103,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.7685197791399639,
+          "mean_transition_entropy": 1.2888511772980897,
+          "n": 777
+        },
+        "Q5": {
+          "mean_seq_len": 110.83268983268984,
+          "median_seq_len": 15.0,
+          "mean_entropy": 0.37628631818139285,
+          "mean_transition_entropy": 0.54312973479734,
+          "n": 777
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_seq_len": 79.04504504504504,
+          "median_seq_len": 20.0,
+          "mean_entropy": 0.6388431823055724,
+          "mean_transition_entropy": 1.0375732681759637,
+          "n": 777
+        },
+        "Q2": {
+          "mean_seq_len": 95.07722007722008,
+          "median_seq_len": 31.0,
+          "mean_entropy": 0.7787580296399991,
+          "mean_transition_entropy": 1.3685336361603553,
+          "n": 777
+        },
+        "Q3": {
+          "mean_seq_len": 137.2590206185567,
+          "median_seq_len": 39.0,
+          "mean_entropy": 0.8077817487336195,
+          "mean_transition_entropy": 1.4140988990758798,
+          "n": 776
+        },
+        "Q4": {
+          "mean_seq_len": 164.64221364221365,
+          "median_seq_len": 42.0,
+          "mean_entropy": 0.797277340595298,
+          "mean_transition_entropy": 1.3479618384489314,
+          "n": 777
+        },
+        "Q5": {
+          "mean_seq_len": 114.58558558558559,
+          "median_seq_len": 17.0,
+          "mean_entropy": 0.7378327677242709,
+          "mean_transition_entropy": 1.112989066416024,
+          "n": 777
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_seq_len": 17.719934102141682,
+          "median_seq_len": 10.0,
+          "mean_entropy": 0.4372816287375203,
+          "mean_transition_entropy": 0.548500038190241,
+          "n": 607
+        },
+        "1": {
+          "mean_seq_len": 102.73319755600815,
+          "median_seq_len": 14.0,
+          "mean_entropy": 0.7035956951979958,
+          "mean_transition_entropy": 0.9499777132491174,
+          "n": 491
+        },
+        "2-3": {
+          "mean_seq_len": 111.9589216944801,
+          "median_seq_len": 23.0,
+          "mean_entropy": 0.7911595262284481,
+          "mean_transition_entropy": 1.269645717074942,
+          "n": 779
+        },
+        "4+": {
+          "mean_seq_len": 154.63477827603387,
+          "median_seq_len": 59.0,
+          "mean_entropy": 0.8439893507451176,
+          "mean_transition_entropy": 1.5399163275755356,
+          "n": 2007
+        }
+      }
+    },
+    "h3_baseline_difficulty": {
+      "activity": {
+        "Q1": {
+          "baseline_auc": 0.6890610233906805,
+          "n_predictions": 5200,
+          "n_students": 924
+        },
+        "Q2": {
+          "baseline_auc": 0.7201321920372039,
+          "n_predictions": 8668,
+          "n_students": 636
+        },
+        "Q3": {
+          "baseline_auc": 0.7111601145667703,
+          "n_predictions": 21164,
+          "n_students": 771
+        },
+        "Q4": {
+          "baseline_auc": 0.6914371619415459,
+          "n_predictions": 55533,
+          "n_students": 780
+        },
+        "Q5": {
+          "baseline_auc": 0.6972859491667676,
+          "n_predictions": 364317,
+          "n_students": 773
+        }
+      },
+      "performance": {
+        "Q1": {
+          "baseline_auc": 0.6439385384919688,
+          "n_predictions": 36158,
+          "n_students": 777
+        },
+        "Q2": {
+          "baseline_auc": 0.5314047338799862,
+          "n_predictions": 75633,
+          "n_students": 795
+        },
+        "Q3": {
+          "baseline_auc": 0.5264808310404165,
+          "n_predictions": 110098,
+          "n_students": 758
+        },
+        "Q4": {
+          "baseline_auc": 0.5359428868328708,
+          "n_predictions": 147653,
+          "n_students": 777
+        },
+        "Q5": {
+          "baseline_auc": 0.6461404024402558,
+          "n_predictions": 85340,
+          "n_students": 777
+        }
+      },
+      "speed": {
+        "Q1": {
+          "baseline_auc": 0.7738381494311987,
+          "n_predictions": 60641,
+          "n_students": 777
+        },
+        "Q2": {
+          "baseline_auc": 0.696676899332004,
+          "n_predictions": 73098,
+          "n_students": 777
+        },
+        "Q3": {
+          "baseline_auc": 0.6945110386687161,
+          "n_predictions": 105737,
+          "n_students": 776
+        },
+        "Q4": {
+          "baseline_auc": 0.6717495866094181,
+          "n_predictions": 127150,
+          "n_students": 777
+        },
+        "Q5": {
+          "baseline_auc": 0.6794250295029614,
+          "n_predictions": 88256,
+          "n_students": 777
+        }
+      },
+      "retry": {
+        "0": {
+          "baseline_auc": 0.8663442333105629,
+          "n_predictions": 10149,
+          "n_students": 607
+        },
+        "1": {
+          "baseline_auc": 0.7006953076884774,
+          "n_predictions": 49951,
+          "n_students": 491
+        },
+        "2-3": {
+          "baseline_auc": 0.7072344850884184,
+          "n_predictions": 86437,
+          "n_students": 779
+        },
+        "4+": {
+          "baseline_auc": 0.681142746615598,
+          "n_predictions": 308345,
+          "n_students": 2007
+        }
+      }
+    },
+    "h4_item_difficulty": {
+      "activity": {
+        "Q1": {
+          "mean_difficulty": -0.7430166549040379,
+          "std_difficulty": 0.9076539818485475,
+          "n_unique_items": 2905,
+          "n_students": 924
+        },
+        "Q2": {
+          "mean_difficulty": -0.7777636761779115,
+          "std_difficulty": 0.9505708164775055,
+          "n_unique_items": 4139,
+          "n_students": 636
+        },
+        "Q3": {
+          "mean_difficulty": -0.7571959381241244,
+          "std_difficulty": 0.9704263565842937,
+          "n_unique_items": 6698,
+          "n_students": 771
+        },
+        "Q4": {
+          "mean_difficulty": -0.6848081997481054,
+          "std_difficulty": 1.0344574918963705,
+          "n_unique_items": 10826,
+          "n_students": 780
+        },
+        "Q5": {
+          "mean_difficulty": -1.1221315747737135,
+          "std_difficulty": 1.4785700216078155,
+          "n_unique_items": 16995,
+          "n_students": 773
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_difficulty": -0.4064855048735623,
+          "std_difficulty": 0.9720348327548909,
+          "n_unique_items": 8617,
+          "n_students": 777
+        },
+        "Q2": {
+          "mean_difficulty": -0.6626914892903977,
+          "std_difficulty": 1.1946248071432761,
+          "n_unique_items": 13282,
+          "n_students": 795
+        },
+        "Q3": {
+          "mean_difficulty": -0.8917560114546583,
+          "std_difficulty": 1.3731377830540499,
+          "n_unique_items": 14482,
+          "n_students": 758
+        },
+        "Q4": {
+          "mean_difficulty": -1.1386099866076473,
+          "std_difficulty": 1.4573063985995174,
+          "n_unique_items": 14133,
+          "n_students": 777
+        },
+        "Q5": {
+          "mean_difficulty": -1.6618803365550614,
+          "std_difficulty": 1.4210950726507183,
+          "n_unique_items": 9090,
+          "n_students": 777
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_difficulty": -1.1073824621357744,
+          "std_difficulty": 1.8669099529016808,
+          "n_unique_items": 8963,
+          "n_students": 777
+        },
+        "Q2": {
+          "mean_difficulty": -0.7736656934321677,
+          "std_difficulty": 1.0979259626486084,
+          "n_unique_items": 12957,
+          "n_students": 777
+        },
+        "Q3": {
+          "mean_difficulty": -0.9657800720310876,
+          "std_difficulty": 1.3080488578652751,
+          "n_unique_items": 14096,
+          "n_students": 776
+        },
+        "Q4": {
+          "mean_difficulty": -1.0981231508670575,
+          "std_difficulty": 1.353703688055962,
+          "n_unique_items": 13915,
+          "n_students": 777
+        },
+        "Q5": {
+          "mean_difficulty": -1.214412168882558,
+          "std_difficulty": 1.4059338185502757,
+          "n_unique_items": 11887,
+          "n_students": 777
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_difficulty": -1.2919916334386086,
+          "std_difficulty": 1.170290014241207,
+          "n_unique_items": 2811,
+          "n_students": 607
+        },
+        "1": {
+          "mean_difficulty": -1.828460134969465,
+          "std_difficulty": 1.8706681127758216,
+          "n_unique_items": 4438,
+          "n_students": 491
+        },
+        "2-3": {
+          "mean_difficulty": -1.3650979230803366,
+          "std_difficulty": 1.6485517504707181,
+          "n_unique_items": 10181,
+          "n_students": 779
+        },
+        "4+": {
+          "mean_difficulty": -0.8102156014149238,
+          "std_difficulty": 1.1620639081429593,
+          "n_unique_items": 16927,
+          "n_students": 2007
+        }
+      }
+    }
+  },
+  "EdNet": {
+    "dataset": "EdNet",
+    "h1_label_variance": {
+      "activity": {
+        "Q1": {
+          "p": 0.3579386717829614,
+          "bernoulli_variance": 0.22981857902521086,
+          "n_students": 2164,
+          "n_responses": 59418
+        },
+        "Q3": {
+          "p": 0.4575388967468175,
+          "bernoulli_variance": 0.2481970547105226,
+          "n_students": 867,
+          "n_responses": 35350
+        },
+        "Q4": {
+          "p": 0.5985399493561769,
+          "bernoulli_variance": 0.2402898783808821,
+          "n_students": 970,
+          "n_responses": 111366
+        },
+        "Q5": {
+          "p": 0.6957017615708699,
+          "bernoulli_variance": 0.21170082051805839,
+          "n_students": 1001,
+          "n_responses": 1452851
+        }
+      },
+      "performance": {
+        "Q1": {
+          "p": 0.23311082978478537,
+          "bernoulli_variance": 0.1787701708218342,
+          "n_students": 1137,
+          "n_responses": 34756
+        },
+        "Q2": {
+          "p": 0.367783788847514,
+          "bernoulli_variance": 0.23251887350848127,
+          "n_students": 868,
+          "n_responses": 42699
+        },
+        "Q3": {
+          "p": 0.5074186550976139,
+          "bernoulli_variance": 0.24994496355654264,
+          "n_students": 996,
+          "n_responses": 126775
+        },
+        "Q4": {
+          "p": 0.6195065581495576,
+          "bernoulli_variance": 0.23571818255924643,
+          "n_students": 1000,
+          "n_responses": 422299
+        },
+        "Q5": {
+          "p": 0.7410475603802971,
+          "bernoulli_variance": 0.19189607363470704,
+          "n_students": 1001,
+          "n_responses": 1032456
+        }
+      },
+      "speed": {
+        "Q1": {
+          "p": 0.6403409293852913,
+          "bernoulli_variance": 0.2303044235392727,
+          "n_students": 1001,
+          "n_responses": 223976
+        },
+        "Q2": {
+          "p": 0.6706217727433055,
+          "bernoulli_variance": 0.2208882106659318,
+          "n_students": 1000,
+          "n_responses": 345882
+        },
+        "Q3": {
+          "p": 0.6821802529166263,
+          "bernoulli_variance": 0.21681035544723407,
+          "n_students": 1000,
+          "n_responses": 351262
+        },
+        "Q4": {
+          "p": 0.680474710370161,
+          "bernoulli_variance": 0.21742887891680648,
+          "n_students": 1000,
+          "n_responses": 353900
+        },
+        "Q5": {
+          "p": 0.6746161759535374,
+          "bernoulli_variance": 0.21950919109536327,
+          "n_students": 1001,
+          "n_responses": 383965
+        }
+      },
+      "retry": {
+        "0": {
+          "p": 0.6720072815607133,
+          "bernoulli_variance": 0.2204134950900935,
+          "n_students": 5002,
+          "n_responses": 1658985
+        }
+      }
+    },
+    "h2_information_content": {
+      "activity": {
+        "Q1": {
+          "mean_seq_len": 27.457486136783732,
+          "median_seq_len": 30.0,
+          "mean_entropy": 0.8665219159252767,
+          "mean_transition_entropy": 1.5740430000837764,
+          "n": 2164
+        },
+        "Q3": {
+          "mean_seq_len": 40.77277970011534,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.923337762029852,
+          "mean_transition_entropy": 1.781173407078847,
+          "n": 867
+        },
+        "Q4": {
+          "mean_seq_len": 114.81030927835052,
+          "median_seq_len": 99.0,
+          "mean_entropy": 0.9406044908123362,
+          "mean_transition_entropy": 1.8629687024353005,
+          "n": 970
+        },
+        "Q5": {
+          "mean_seq_len": 1451.3996003996003,
+          "median_seq_len": 752.0,
+          "mean_entropy": 0.8884772677202831,
+          "mean_transition_entropy": 1.7921027857118474,
+          "n": 1001
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_seq_len": 30.56816182937555,
+          "median_seq_len": 30.0,
+          "mean_entropy": 0.7662650581666545,
+          "mean_transition_entropy": 1.3175494790630646,
+          "n": 1137
+        },
+        "Q2": {
+          "mean_seq_len": 49.19239631336406,
+          "median_seq_len": 30.0,
+          "mean_entropy": 0.9444964104093825,
+          "mean_transition_entropy": 1.79735746429096,
+          "n": 868
+        },
+        "Q3": {
+          "mean_seq_len": 127.28413654618474,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.995431995649132,
+          "mean_transition_entropy": 1.9394391210109254,
+          "n": 996
+        },
+        "Q4": {
+          "mean_seq_len": 422.299,
+          "median_seq_len": 114.0,
+          "mean_entropy": 0.9614405710356198,
+          "mean_transition_entropy": 1.9001382348651,
+          "n": 1000
+        },
+        "Q5": {
+          "mean_seq_len": 1031.4245754245753,
+          "median_seq_len": 347.0,
+          "mean_entropy": 0.832649623122043,
+          "mean_transition_entropy": 1.6598414484387751,
+          "n": 1001
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_seq_len": 223.75224775224774,
+          "median_seq_len": 30.0,
+          "mean_entropy": 0.8423761486456756,
+          "mean_transition_entropy": 1.5623105310376328,
+          "n": 1001
+        },
+        "Q2": {
+          "mean_seq_len": 345.882,
+          "median_seq_len": 50.0,
+          "mean_entropy": 0.9019115516819677,
+          "mean_transition_entropy": 1.7275737306581669,
+          "n": 1000
+        },
+        "Q3": {
+          "mean_seq_len": 351.262,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.9049710937332314,
+          "mean_transition_entropy": 1.7378392097098063,
+          "n": 1000
+        },
+        "Q4": {
+          "mean_seq_len": 353.9,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.9150756892063423,
+          "mean_transition_entropy": 1.763600859814858,
+          "n": 1000
+        },
+        "Q5": {
+          "mean_seq_len": 383.5814185814186,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.9113511562460418,
+          "mean_transition_entropy": 1.7568374467801715,
+          "n": 1001
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_seq_len": 331.6643342662935,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.895129821435056,
+          "mean_transition_entropy": 1.7096123402595866,
+          "n": 5002
+        }
+      }
+    },
+    "h3_baseline_difficulty": {
+      "activity": {
+        "Q1": {
+          "baseline_auc": 0.5947655527776898,
+          "n_predictions": 57254,
+          "n_students": 2164
+        },
+        "Q3": {
+          "baseline_auc": 0.6025558906340911,
+          "n_predictions": 34483,
+          "n_students": 867
+        },
+        "Q4": {
+          "baseline_auc": 0.6095599733306675,
+          "n_predictions": 110396,
+          "n_students": 970
+        },
+        "Q5": {
+          "baseline_auc": 0.6136456706042636,
+          "n_predictions": 1451850,
+          "n_students": 1001
+        }
+      },
+      "performance": {
+        "Q1": {
+          "baseline_auc": 0.46315492038340483,
+          "n_predictions": 33619,
+          "n_students": 1137
+        },
+        "Q2": {
+          "baseline_auc": 0.4687682952168245,
+          "n_predictions": 41831,
+          "n_students": 868
+        },
+        "Q3": {
+          "baseline_auc": 0.5092760370671959,
+          "n_predictions": 125779,
+          "n_students": 996
+        },
+        "Q4": {
+          "baseline_auc": 0.5247464444038338,
+          "n_predictions": 421299,
+          "n_students": 1000
+        },
+        "Q5": {
+          "baseline_auc": 0.5787158615359993,
+          "n_predictions": 1031455,
+          "n_students": 1001
+        }
+      },
+      "speed": {
+        "Q1": {
+          "baseline_auc": 0.6570528295826071,
+          "n_predictions": 222975,
+          "n_students": 1001
+        },
+        "Q2": {
+          "baseline_auc": 0.6168582501715709,
+          "n_predictions": 344882,
+          "n_students": 1000
+        },
+        "Q3": {
+          "baseline_auc": 0.6308325398913801,
+          "n_predictions": 350262,
+          "n_students": 1000
+        },
+        "Q4": {
+          "baseline_auc": 0.6235028520782036,
+          "n_predictions": 352900,
+          "n_students": 1000
+        },
+        "Q5": {
+          "baseline_auc": 0.6379372962208121,
+          "n_predictions": 382964,
+          "n_students": 1001
+        }
+      },
+      "retry": {
+        "0": {
+          "baseline_auc": 0.6326885943258141,
+          "n_predictions": 1653983,
+          "n_students": 5002
+        }
+      }
+    },
+    "h4_item_difficulty": {
+      "activity": {
+        "Q1": {
+          "mean_difficulty": 0.43929460129581926,
+          "std_difficulty": 0.7752413153082284,
+          "n_unique_items": 980,
+          "n_students": 2164
+        },
+        "Q3": {
+          "mean_difficulty": 0.04397602822492856,
+          "std_difficulty": 1.0100132374489563,
+          "n_unique_items": 3388,
+          "n_students": 867
+        },
+        "Q4": {
+          "mean_difficulty": -0.6325447362410623,
+          "std_difficulty": 1.0421644901805562,
+          "n_unique_items": 8868,
+          "n_students": 970
+        },
+        "Q5": {
+          "mean_difficulty": -0.9335888396900519,
+          "std_difficulty": 0.928060925107339,
+          "n_unique_items": 11822,
+          "n_students": 1001
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_difficulty": 0.37531089114023125,
+          "std_difficulty": 0.821868860797119,
+          "n_unique_items": 1418,
+          "n_students": 1137
+        },
+        "Q2": {
+          "mean_difficulty": -0.15667879761106254,
+          "std_difficulty": 1.0671835871039945,
+          "n_unique_items": 7479,
+          "n_students": 868
+        },
+        "Q3": {
+          "mean_difficulty": -0.6567523875172925,
+          "std_difficulty": 1.042625014827314,
+          "n_unique_items": 10713,
+          "n_students": 996
+        },
+        "Q4": {
+          "mean_difficulty": -0.8772739192004835,
+          "std_difficulty": 0.9339684532728617,
+          "n_unique_items": 11523,
+          "n_students": 1000
+        },
+        "Q5": {
+          "mean_difficulty": -0.9218557418742619,
+          "std_difficulty": 0.9465960663458078,
+          "n_unique_items": 11822,
+          "n_students": 1001
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_difficulty": -0.7948028927272011,
+          "std_difficulty": 0.9685766449624874,
+          "n_unique_items": 11165,
+          "n_students": 1001
+        },
+        "Q2": {
+          "mean_difficulty": -0.8459663219302013,
+          "std_difficulty": 0.9648759131939437,
+          "n_unique_items": 11686,
+          "n_students": 1000
+        },
+        "Q3": {
+          "mean_difficulty": -0.8498666358173798,
+          "std_difficulty": 0.9741700985965771,
+          "n_unique_items": 11587,
+          "n_students": 1000
+        },
+        "Q4": {
+          "mean_difficulty": -0.8534904077701687,
+          "std_difficulty": 0.9821697576679185,
+          "n_unique_items": 11625,
+          "n_students": 1000
+        },
+        "Q5": {
+          "mean_difficulty": -0.8541286096585131,
+          "std_difficulty": 0.9934191987671123,
+          "n_unique_items": 11585,
+          "n_students": 1001
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_difficulty": -0.8433788715456786,
+          "std_difficulty": 0.9778878868494226,
+          "n_unique_items": 11824,
+          "n_students": 5002
+        }
+      }
+    }
+  },
+  "junyi": {
+    "dataset": "junyi",
+    "h1_label_variance": {
+      "activity": {
+        "Q1": {
+          "p": 0.7673284894639365,
+          "bernoulli_variance": 0.17853547872092998,
+          "n_students": 61607,
+          "n_responses": 386055
+        },
+        "Q2": {
+          "p": 0.7251496491479307,
+          "bernoulli_variance": 0.19930763548856373,
+          "n_students": 16598,
+          "n_responses": 174575
+        },
+        "Q3": {
+          "p": 0.779734685125309,
+          "bernoulli_variance": 0.17174850593784424,
+          "n_students": 38090,
+          "n_responses": 830108
+        },
+        "Q4": {
+          "p": 0.8180557039464884,
+          "bernoulli_variance": 0.14884056918710373,
+          "n_students": 37271,
+          "n_responses": 2377354
+        },
+        "Q5": {
+          "p": 0.8336684716943654,
+          "bernoulli_variance": 0.13866535099714647,
+          "n_students": 38308,
+          "n_responses": 22085903
+        }
+      },
+      "performance": {
+        "Q1": {
+          "p": 0.5373099589493591,
+          "bernoulli_variance": 0.24860796696319715,
+          "n_students": 42121,
+          "n_responses": 1409235
+        },
+        "Q2": {
+          "p": 0.7538884464242035,
+          "bernoulli_variance": 0.18554065677230436,
+          "n_students": 36867,
+          "n_responses": 5907565
+        },
+        "Q3": {
+          "p": 0.8398736221689794,
+          "bernoulli_variance": 0.13448592095373782,
+          "n_students": 42357,
+          "n_responses": 9841283
+        },
+        "Q4": {
+          "p": 0.9031182617514911,
+          "bernoulli_variance": 0.08749566704245629,
+          "n_students": 32175,
+          "n_responses": 7018237
+        },
+        "Q5": {
+          "p": 0.9612374267960123,
+          "bernoulli_variance": 0.03726003612259318,
+          "n_students": 38354,
+          "n_responses": 1677675
+        }
+      },
+      "speed": {
+        "Q1": {
+          "p": 0.8823834366914082,
+          "bernoulli_variance": 0.10378290734406784,
+          "n_students": 38378,
+          "n_responses": 4540687
+        },
+        "Q2": {
+          "p": 0.8446312784990776,
+          "bernoulli_variance": 0.13122928188009123,
+          "n_students": 38389,
+          "n_responses": 7182250
+        },
+        "Q3": {
+          "p": 0.8230902084784936,
+          "bernoulli_variance": 0.14561271718532356,
+          "n_students": 38357,
+          "n_responses": 6646393
+        },
+        "Q4": {
+          "p": 0.7975977229578733,
+          "bernoulli_variance": 0.16143559529028886,
+          "n_students": 38375,
+          "n_responses": 4997009
+        },
+        "Q5": {
+          "p": 0.7629885321764746,
+          "bernoulli_variance": 0.1808370319436634,
+          "n_students": 38375,
+          "n_responses": 2487656
+        }
+      },
+      "retry": {
+        "0": {
+          "p": 0.9356679297878827,
+          "bernoulli_variance": 0.060193454954340496,
+          "n_students": 37166,
+          "n_responses": 344385
+        },
+        "1": {
+          "p": 0.8515746897290819,
+          "bernoulli_variance": 0.1263952375418998,
+          "n_students": 25745,
+          "n_responses": 433895
+        },
+        "2-3": {
+          "p": 0.8557155208686733,
+          "bernoulli_variance": 0.12346646821312844,
+          "n_students": 48244,
+          "n_responses": 2036761
+        },
+        "4+": {
+          "p": 0.8243692400271297,
+          "bernoulli_variance": 0.1447845961242223,
+          "n_students": 80719,
+          "n_responses": 23038954
+        }
+      }
+    },
+    "h2_information_content": {
+      "activity": {
+        "Q1": {
+          "mean_seq_len": 6.266414530816303,
+          "median_seq_len": 7.0,
+          "mean_entropy": 0.50357978618715,
+          "mean_transition_entropy": 0.45888704413093745,
+          "n": 61607
+        },
+        "Q2": {
+          "mean_seq_len": 10.51783347391252,
+          "median_seq_len": 10.0,
+          "mean_entropy": 0.648266620063013,
+          "mean_transition_entropy": 0.8738504943848698,
+          "n": 16598
+        },
+        "Q3": {
+          "mean_seq_len": 21.793331583092677,
+          "median_seq_len": 21.0,
+          "mean_entropy": 0.607400406587288,
+          "mean_transition_entropy": 0.9762995343792235,
+          "n": 38090
+        },
+        "Q4": {
+          "mean_seq_len": 63.78562421185372,
+          "median_seq_len": 58.0,
+          "mean_entropy": 0.6040882324982003,
+          "mean_transition_entropy": 1.1616174003504194,
+          "n": 37271
+        },
+        "Q5": {
+          "mean_seq_len": 576.5350057429257,
+          "median_seq_len": 304.0,
+          "mean_entropy": 0.6027654677755675,
+          "mean_transition_entropy": 1.3147006423363885,
+          "n": 38308
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_seq_len": 33.45682676099808,
+          "median_seq_len": 8.0,
+          "mean_entropy": 0.8463670309886044,
+          "mean_transition_entropy": 1.16952541296757,
+          "n": 42121
+        },
+        "Q2": {
+          "mean_seq_len": 160.23991645645157,
+          "median_seq_len": 28.0,
+          "mean_entropy": 0.80514228780177,
+          "mean_transition_entropy": 1.3444540760741566,
+          "n": 36867
+        },
+        "Q3": {
+          "mean_seq_len": 232.34136034185613,
+          "median_seq_len": 40.0,
+          "mean_entropy": 0.6110517563924585,
+          "mean_transition_entropy": 1.0507867770742,
+          "n": 42357
+        },
+        "Q4": {
+          "mean_seq_len": 218.1270240870241,
+          "median_seq_len": 65.0,
+          "mean_entropy": 0.44468752092341174,
+          "mean_transition_entropy": 0.8079403628437033,
+          "n": 32175
+        },
+        "Q5": {
+          "mean_seq_len": 43.74185221880378,
+          "median_seq_len": 8.0,
+          "mean_entropy": 0.13042749437996878,
+          "mean_transition_entropy": 0.1118277937086406,
+          "n": 38354
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_seq_len": 118.31484183646882,
+          "median_seq_len": 18.0,
+          "mean_entropy": 0.3927417463684875,
+          "mean_transition_entropy": 0.5949568299029591,
+          "n": 38378
+        },
+        "Q2": {
+          "mean_seq_len": 187.09135429419885,
+          "median_seq_len": 33.0,
+          "mean_entropy": 0.5308339243233066,
+          "mean_transition_entropy": 0.8856113934812296,
+          "n": 38389
+        },
+        "Q3": {
+          "mean_seq_len": 173.27718538988972,
+          "median_seq_len": 29.0,
+          "mean_entropy": 0.6011586714702121,
+          "mean_transition_entropy": 0.9904106300945631,
+          "n": 38357
+        },
+        "Q4": {
+          "mean_seq_len": 130.21521824104235,
+          "median_seq_len": 21.0,
+          "mean_entropy": 0.6564795496059005,
+          "mean_transition_entropy": 1.0423912396230979,
+          "n": 38375
+        },
+        "Q5": {
+          "mean_seq_len": 64.82491205211727,
+          "median_seq_len": 11.0,
+          "mean_entropy": 0.6989886813458691,
+          "mean_transition_entropy": 1.011031527601876,
+          "n": 38375
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_seq_len": 9.266130334176397,
+          "median_seq_len": 8.0,
+          "mean_entropy": 0.2245634681399364,
+          "mean_transition_entropy": 0.14550711800960747,
+          "n": 37166
+        },
+        "1": {
+          "mean_seq_len": 16.853563798795882,
+          "median_seq_len": 9.0,
+          "mean_entropy": 0.6204479175528819,
+          "mean_transition_entropy": 0.6858953894970227,
+          "n": 25745
+        },
+        "2-3": {
+          "mean_seq_len": 42.217913108365806,
+          "median_seq_len": 19.0,
+          "mean_entropy": 0.6414793154376267,
+          "mean_transition_entropy": 0.9553703474410231,
+          "n": 48244
+        },
+        "4+": {
+          "mean_seq_len": 285.4216974937747,
+          "median_seq_len": 82.0,
+          "mean_entropy": 0.6845783173611372,
+          "mean_transition_entropy": 1.294157346358002,
+          "n": 80719
+        }
+      }
+    },
+    "h3_baseline_difficulty": {
+      "activity": {
+        "Q1": {
+          "baseline_auc": 0.7113774635378344,
+          "n_predictions": 324448,
+          "n_students": 61607
+        },
+        "Q2": {
+          "baseline_auc": 0.6750866602063715,
+          "n_predictions": 157977,
+          "n_students": 16598
+        },
+        "Q3": {
+          "baseline_auc": 0.7018812724827439,
+          "n_predictions": 792018,
+          "n_students": 38090
+        },
+        "Q4": {
+          "baseline_auc": 0.6845714036549799,
+          "n_predictions": 2340083,
+          "n_students": 37271
+        },
+        "Q5": {
+          "baseline_auc": 0.6444600386189832,
+          "n_predictions": 22047595,
+          "n_students": 38308
+        }
+      },
+      "performance": {
+        "Q1": {
+          "baseline_auc": 0.6054476970755308,
+          "n_predictions": 1367114,
+          "n_students": 42121
+        },
+        "Q2": {
+          "baseline_auc": 0.5388846238856375,
+          "n_predictions": 5870698,
+          "n_students": 36867
+        },
+        "Q3": {
+          "baseline_auc": 0.5293488403894548,
+          "n_predictions": 9798926,
+          "n_students": 42357
+        },
+        "Q4": {
+          "baseline_auc": 0.5232836065785178,
+          "n_predictions": 6986062,
+          "n_students": 32175
+        },
+        "Q5": {
+          "baseline_auc": 0.5540261037044778,
+          "n_predictions": 1639321,
+          "n_students": 38354
+        }
+      },
+      "speed": {
+        "Q1": {
+          "baseline_auc": 0.6452495852615807,
+          "n_predictions": 4502309,
+          "n_students": 38378
+        },
+        "Q2": {
+          "baseline_auc": 0.6363831375897052,
+          "n_predictions": 7143861,
+          "n_students": 38389
+        },
+        "Q3": {
+          "baseline_auc": 0.6318089581228292,
+          "n_predictions": 6608036,
+          "n_students": 38357
+        },
+        "Q4": {
+          "baseline_auc": 0.6399577751351748,
+          "n_predictions": 4958634,
+          "n_students": 38375
+        },
+        "Q5": {
+          "baseline_auc": 0.6613721428248184,
+          "n_predictions": 2449281,
+          "n_students": 38375
+        }
+      },
+      "retry": {
+        "0": {
+          "baseline_auc": 0.7995907061839713,
+          "n_predictions": 307219,
+          "n_students": 37166
+        },
+        "1": {
+          "baseline_auc": 0.5892961176333106,
+          "n_predictions": 408150,
+          "n_students": 25745
+        },
+        "2-3": {
+          "baseline_auc": 0.6552641021490264,
+          "n_predictions": 1988517,
+          "n_students": 48244
+        },
+        "4+": {
+          "baseline_auc": 0.6457638808273225,
+          "n_predictions": 22958235,
+          "n_students": 80719
+        }
+      }
+    },
+    "h4_item_difficulty": {
+      "activity": {
+        "Q1": {
+          "mean_difficulty": -1.7696259095066458,
+          "std_difficulty": 0.8829909975239797,
+          "n_unique_items": 671,
+          "n_students": 61607
+        },
+        "Q2": {
+          "mean_difficulty": -1.764481435583968,
+          "std_difficulty": 0.9162279854382948,
+          "n_unique_items": 636,
+          "n_students": 16598
+        },
+        "Q3": {
+          "mean_difficulty": -1.8580218597271383,
+          "std_difficulty": 0.9170043306294039,
+          "n_unique_items": 683,
+          "n_students": 38090
+        },
+        "Q4": {
+          "mean_difficulty": -1.9931920368498077,
+          "std_difficulty": 0.9295564555580702,
+          "n_unique_items": 704,
+          "n_students": 37271
+        },
+        "Q5": {
+          "mean_difficulty": -1.8018072374272833,
+          "std_difficulty": 0.8980787245095753,
+          "n_unique_items": 721,
+          "n_students": 38308
+        }
+      },
+      "performance": {
+        "Q1": {
+          "mean_difficulty": -1.4212573156767474,
+          "std_difficulty": 0.8883224817652193,
+          "n_unique_items": 714,
+          "n_students": 42121
+        },
+        "Q2": {
+          "mean_difficulty": -1.655322908746605,
+          "std_difficulty": 0.8639879642620508,
+          "n_unique_items": 713,
+          "n_students": 36867
+        },
+        "Q3": {
+          "mean_difficulty": -1.7870272911522878,
+          "std_difficulty": 0.8825219550938401,
+          "n_unique_items": 709,
+          "n_students": 42357
+        },
+        "Q4": {
+          "mean_difficulty": -1.9782002901941147,
+          "std_difficulty": 0.9030471939210382,
+          "n_unique_items": 702,
+          "n_students": 32175
+        },
+        "Q5": {
+          "mean_difficulty": -2.2737991657886867,
+          "std_difficulty": 0.8694561397332982,
+          "n_unique_items": 693,
+          "n_students": 38354
+        }
+      },
+      "speed": {
+        "Q1": {
+          "mean_difficulty": -2.179165569945854,
+          "std_difficulty": 0.9044477549070307,
+          "n_unique_items": 697,
+          "n_students": 38378
+        },
+        "Q2": {
+          "mean_difficulty": -1.8823494758370842,
+          "std_difficulty": 0.8871360419623491,
+          "n_unique_items": 699,
+          "n_students": 38389
+        },
+        "Q3": {
+          "mean_difficulty": -1.7566680320079504,
+          "std_difficulty": 0.8739311189046118,
+          "n_unique_items": 701,
+          "n_students": 38357
+        },
+        "Q4": {
+          "mean_difficulty": -1.641375943860785,
+          "std_difficulty": 0.8621618248369745,
+          "n_unique_items": 717,
+          "n_students": 38375
+        },
+        "Q5": {
+          "mean_difficulty": -1.517387953514127,
+          "std_difficulty": 0.8760835837811871,
+          "n_unique_items": 712,
+          "n_students": 38375
+        }
+      },
+      "retry": {
+        "0": {
+          "mean_difficulty": -2.1686143155382855,
+          "std_difficulty": 0.8473533508082329,
+          "n_unique_items": 643,
+          "n_students": 37166
+        },
+        "1": {
+          "mean_difficulty": -1.9843768531452373,
+          "std_difficulty": 0.8869879849907096,
+          "n_unique_items": 668,
+          "n_students": 25745
+        },
+        "2-3": {
+          "mean_difficulty": -1.9991169219000928,
+          "std_difficulty": 0.9098450225286339,
+          "n_unique_items": 695,
+          "n_students": 48244
+        },
+        "4+": {
+          "mean_difficulty": -1.7963947583044682,
+          "std_difficulty": 0.9006363661199548,
+          "n_unique_items": 721,
+          "n_students": 80719
+        }
+      }
+    }
+  }
+}

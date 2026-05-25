@@ -1,0 +1,128 @@
+{
+  "ASSIST2009": {
+    "model": "DKT-LSTM",
+    "overall_auc": 0.8335,
+    "theta_mae_regression": {
+      "slope": -0.0413,
+      "r2": 0.1588
+    },
+    "confound_regression": {
+      "activity": {
+        "beta_theta": -0.0395,
+        "beta_feature": -0.0001,
+        "delta_r2": 0.0462,
+        "f_stat": 44.95,
+        "p_val": 0.0,
+        "confounded": false
+      },
+      "performance": {
+        "beta_theta": -0.0396,
+        "beta_feature": -0.0085,
+        "delta_r2": 0.0,
+        "f_stat": 0.01,
+        "p_val": 0.9043,
+        "confounded": true
+      },
+      "speed": {
+        "beta_theta": -0.0413,
+        "beta_feature": -0.0,
+        "delta_r2": 0.0,
+        "f_stat": 0.0,
+        "p_val": 0.9567,
+        "confounded": true
+      },
+      "retry": {
+        "beta_theta": -0.034,
+        "beta_feature": 0.0637,
+        "delta_r2": 0.0348,
+        "f_stat": 33.43,
+        "p_val": 0.0,
+        "confounded": false
+      }
+    }
+  },
+  "junyi": {
+    "model": "DKT-LSTM",
+    "overall_auc": 0.787,
+    "theta_mae_regression": {
+      "slope": -0.0873,
+      "r2": 0.5586
+    },
+    "confound_regression": {
+      "activity": {
+        "beta_theta": -0.0871,
+        "beta_feature": -0.0,
+        "delta_r2": 0.0087,
+        "f_stat": 40.14,
+        "p_val": 0.0,
+        "confounded": false
+      },
+      "performance": {
+        "beta_theta": -0.0505,
+        "beta_feature": -0.2017,
+        "delta_r2": 0.0122,
+        "f_stat": 56.89,
+        "p_val": 0.0,
+        "confounded": false
+      },
+      "speed": {
+        "beta_theta": -0.0874,
+        "beta_feature": -0.0,
+        "delta_r2": 0.0003,
+        "f_stat": 1.22,
+        "p_val": 0.2702,
+        "confounded": true
+      },
+      "retry": {
+        "beta_theta": -0.0866,
+        "beta_feature": 0.0043,
+        "delta_r2": 0.0001,
+        "f_stat": 0.54,
+        "p_val": 0.4619,
+        "confounded": true
+      }
+    }
+  },
+  "EdNet": {
+    "model": "DKT-LSTM",
+    "overall_auc": 0.723,
+    "theta_mae_regression": {
+      "slope": 0.0167,
+      "r2": 0.0803
+    },
+    "confound_regression": {
+      "activity": {
+        "beta_theta": 0.017,
+        "beta_feature": -0.0,
+        "delta_r2": 0.0003,
+        "f_stat": 0.27,
+        "p_val": 0.6022,
+        "confounded": true
+      },
+      "performance": {
+        "beta_theta": -0.0179,
+        "beta_feature": 0.1427,
+        "delta_r2": 0.0046,
+        "f_stat": 4.99,
+        "p_val": 0.0257,
+        "confounded": false
+      },
+      "speed": {
+        "beta_theta": 0.0162,
+        "beta_feature": 0.0,
+        "delta_r2": 0.0073,
+        "f_stat": 7.94,
+        "p_val": 0.0049,
+        "confounded": false
+      },
+      "retry": {
+        "beta_theta": 0.0167,
+        "beta_feature": 0.0,
+        "delta_r2": 0.0,
+        "f_stat": 0.0,
+        "p_val": 1.0,
+        "confounded": true
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "power_table": {
+    "0.03": {
+      "ASSIST2009 (n=155)": 0.09,
+      "junyi (n=1200)": 0.29,
+      "EdNet (n=200)": 0.13
+    },
+    "0.04": {
+      "ASSIST2009 (n=155)": 0.14,
+      "junyi (n=1200)": 0.38,
+      "EdNet (n=200)": 0.14
+    },
+    "0.05": {
+      "ASSIST2009 (n=155)": 0.17,
+      "junyi (n=1200)": 0.59,
+      "EdNet (n=200)": 0.14
+    },
+    "0.06": {
+      "ASSIST2009 (n=155)": 0.22,
+      "junyi (n=1200)": 0.72,
+      "EdNet (n=200)": 0.21
+    },
+    "0.07": {
+      "ASSIST2009 (n=155)": 0.26,
+      "junyi (n=1200)": 0.87,
+      "EdNet (n=200)": 0.24
+    },
+    "0.08": {
+      "ASSIST2009 (n=155)": 0.29,
+      "junyi (n=1200)": 0.97,
+      "EdNet (n=200)": 0.3
+    },
+    "0.1": {
+      "ASSIST2009 (n=155)": 0.37,
+      "junyi (n=1200)": 1.0,
+      "EdNet (n=200)": 0.43
+    },
+    "0.12": {
+      "ASSIST2009 (n=155)": 0.57,
+      "junyi (n=1200)": 1.0,
+      "EdNet (n=200)": 0.6
+    }
+  },
+  "actual_gap_power": {
+    "ASSIST2009 activity": 0.21,
+    "ASSIST2009 performance": 0.26,
+    "ASSIST2009 speed": 0.31,
+    "ASSIST2009 retry": 0.22,
+    "junyi activity": 0.22,
+    "junyi performance": 0.14,
+    "junyi speed": 0.14,
+    "junyi retry": 0.1
+  },
+  "notes": [
+    "Power = P(reject H0 | true gap exists)",
+    "Permutation test: 500 permutations, α=0.05",
+    "300 simulations per configuration"
+  ]
+}

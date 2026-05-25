@@ -1,0 +1,464 @@
+{
+  "ASSIST2009": {
+    "dataset": "ASSIST2009",
+    "model": "DKT-LSTM",
+    "overall_auc": 0.8327591821420453,
+    "n_test": 777,
+    "theta_tercile_boundaries": [
+      0.27663461938858114,
+      1.105247436225387
+    ],
+    "uncontrolled_fine_gaps": {
+      "activity": 0.07771328180637604,
+      "performance": 0.10224978481557423,
+      "speed": 0.10049371375062355,
+      "retry": 0.10067933982424582
+    },
+    "uncontrolled_binary_gaps": {
+      "activity": 0.03912065636027062,
+      "performance": 0.0715729945286595,
+      "speed": 0.08424523426982522,
+      "retry": 0.07819277783769085
+    },
+    "controlled_binary_results": {
+      "T1": {
+        "n": 259,
+        "theta_range": [
+          -Infinity,
+          0.27663461938858114
+        ],
+        "gaps": {
+          "activity": 0.09519086741978311,
+          "performance": 0.054561154512798526,
+          "speed": 0.051019426128372514,
+          "retry": 0.09016106442577043
+        }
+      },
+      "T2": {
+        "n": 259,
+        "theta_range": [
+          0.27663461938858114,
+          1.105247436225387
+        ],
+        "gaps": {
+          "activity": 0.03762910569633271,
+          "performance": 0.03330822584188553,
+          "speed": 0.06908940791506468,
+          "retry": 0.07603165422714298
+        }
+      },
+      "T3": {
+        "n": 259,
+        "theta_range": [
+          1.105247436225387,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.03322185208977657,
+          "performance": 0.04475242833451798,
+          "speed": 0.0578077710153182,
+          "retry": 0.06638134781220062
+        }
+      }
+    },
+    "controlled_fine_results": {
+      "T1": {
+        "n": 259,
+        "theta_range": [
+          -Infinity,
+          0.27663461938858114
+        ],
+        "gaps": {
+          "activity": 0.13180185486758356,
+          "performance": 0.07137144380546134,
+          "speed": 0.14810797366293804,
+          "retry": 0.10828877005347604
+        }
+      },
+      "T2": {
+        "n": 259,
+        "theta_range": [
+          0.27663461938858114,
+          1.105247436225387
+        ],
+        "gaps": {
+          "activity": 0.08802216538789442,
+          "performance": 0.12743652743652734,
+          "speed": 0.16737132352941164,
+          "retry": 0.1382163742690059
+        }
+      },
+      "T3": {
+        "n": 259,
+        "theta_range": [
+          1.105247436225387,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.1364809782608697,
+          "performance": 0.06295190300416131,
+          "speed": 0.1117738005997001,
+          "retry": 0.14221051554828135
+        }
+      }
+    },
+    "summary": {
+      "activity": {
+        "uncontrolled_binary": 0.03912065636027062,
+        "uncontrolled_fine": 0.07771328180637604,
+        "controlled_mean": 0.0553472750686308,
+        "controlled_per_tercile": {
+          "T1": 0.09519086741978311,
+          "T2": 0.03762910569633271,
+          "T3": 0.03322185208977657
+        },
+        "ratio": 1.4147839074816566,
+        "interpretation": "PERSISTS (real gap)"
+      },
+      "performance": {
+        "uncontrolled_binary": 0.0715729945286595,
+        "uncontrolled_fine": 0.10224978481557423,
+        "controlled_mean": 0.04420726956306734,
+        "controlled_per_tercile": {
+          "T1": 0.054561154512798526,
+          "T2": 0.03330822584188553,
+          "T3": 0.04475242833451798
+        },
+        "ratio": 0.6176529269760498,
+        "interpretation": "PARTIALLY confounded"
+      },
+      "speed": {
+        "uncontrolled_binary": 0.08424523426982522,
+        "uncontrolled_fine": 0.10049371375062355,
+        "controlled_mean": 0.05930553501958513,
+        "controlled_per_tercile": {
+          "T1": 0.051019426128372514,
+          "T2": 0.06908940791506468,
+          "T3": 0.0578077710153182
+        },
+        "ratio": 0.703963085076577,
+        "interpretation": "PERSISTS (real gap)"
+      },
+      "retry": {
+        "uncontrolled_binary": 0.07819277783769085,
+        "uncontrolled_fine": 0.10067933982424582,
+        "controlled_mean": 0.07752468882170467,
+        "controlled_per_tercile": {
+          "T1": 0.09016106442577043,
+          "T2": 0.07603165422714298,
+          "T3": 0.06638134781220062
+        },
+        "ratio": 0.9914558731066829,
+        "interpretation": "PERSISTS (real gap)"
+      }
+    }
+  },
+  "EdNet": {
+    "dataset": "EdNet",
+    "model": "DKT-LSTM",
+    "overall_auc": 0.7223837624848902,
+    "n_test": 1001,
+    "theta_tercile_boundaries": [
+      -0.4251439917918912,
+      0.4103119370162669
+    ],
+    "uncontrolled_fine_gaps": {
+      "activity": 0.07888316494558312,
+      "performance": 0.12491555200620441,
+      "speed": 0.1139999092247238,
+      "retry": 0.0
+    },
+    "uncontrolled_binary_gaps": {
+      "activity": 0.024828778022749187,
+      "performance": 0.03023361707145822,
+      "speed": 0.06286854396570507,
+      "retry": 0.0
+    },
+    "controlled_binary_results": {
+      "T1": {
+        "n": 335,
+        "theta_range": [
+          -Infinity,
+          -0.4251439917918912
+        ],
+        "gaps": {
+          "activity": 0.03810661452263009,
+          "performance": 0.07110826939471437,
+          "speed": 0.006810948358263014,
+          "retry": 0.0
+        }
+      },
+      "T2": {
+        "n": 333,
+        "theta_range": [
+          -0.4251439917918912,
+          0.4103119370162669
+        ],
+        "gaps": {
+          "activity": 0.0033883768561188132,
+          "performance": 0.13228673835125448,
+          "speed": 0.11769313010945803,
+          "retry": 0.0
+        }
+      },
+      "T3": {
+        "n": 333,
+        "theta_range": [
+          0.4103119370162669,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.017202184674897425,
+          "performance": 0.030783960131786192,
+          "speed": 0.005690099901736079,
+          "retry": 0.0
+        }
+      }
+    },
+    "controlled_fine_results": {
+      "T1": {
+        "n": 335,
+        "theta_range": [
+          -Infinity,
+          -0.4251439917918912
+        ],
+        "gaps": {
+          "activity": 0.10254201938412444,
+          "performance": 0.18234610917537752,
+          "speed": 0.041027378222500244,
+          "retry": 0.0
+        }
+      },
+      "T2": {
+        "n": 333,
+        "theta_range": [
+          -0.4251439917918912,
+          0.4103119370162669
+        ],
+        "gaps": {
+          "activity": 0.05808610279085247,
+          "performance": 0.3157142857142856,
+          "speed": 0.2472552910052911,
+          "retry": 0.0
+        }
+      },
+      "T3": {
+        "n": 333,
+        "theta_range": [
+          0.4103119370162669,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.19257414934695916,
+          "performance": 0.1561266690298948,
+          "speed": 0.10117967332123401,
+          "retry": 0.0
+        }
+      }
+    },
+    "summary": {
+      "activity": {
+        "uncontrolled_binary": 0.024828778022749187,
+        "uncontrolled_fine": 0.07888316494558312,
+        "controlled_mean": 0.01956572535121544,
+        "controlled_per_tercile": {
+          "T1": 0.03810661452263009,
+          "T2": 0.0033883768561188132,
+          "T3": 0.017202184674897425
+        },
+        "ratio": 0.7880261095930089,
+        "interpretation": "PERSISTS (real gap)"
+      },
+      "performance": {
+        "uncontrolled_binary": 0.03023361707145822,
+        "uncontrolled_fine": 0.12491555200620441,
+        "controlled_mean": 0.07805965595925168,
+        "controlled_per_tercile": {
+          "T1": 0.07110826939471437,
+          "T2": 0.13228673835125448,
+          "T3": 0.030783960131786192
+        },
+        "ratio": 2.5818828020066187,
+        "interpretation": "PERSISTS (amplified in strata)"
+      },
+      "speed": {
+        "uncontrolled_binary": 0.06286854396570507,
+        "uncontrolled_fine": 0.1139999092247238,
+        "controlled_mean": 0.043398059456485706,
+        "controlled_per_tercile": {
+          "T1": 0.006810948358263014,
+          "T2": 0.11769313010945803,
+          "T3": 0.005690099901736079
+        },
+        "ratio": 0.6902984659571477,
+        "interpretation": "PARTIALLY confounded"
+      },
+      "retry": {
+        "uncontrolled_binary": 0.0,
+        "uncontrolled_fine": 0.0,
+        "controlled_mean": 0.0,
+        "controlled_per_tercile": {
+          "T1": 0.0,
+          "T2": 0.0,
+          "T3": 0.0
+        },
+        "ratio": 0.0,
+        "interpretation": "CONFOUNDED by theta"
+      }
+    }
+  },
+  "junyi": {
+    "dataset": "junyi",
+    "model": "DKT-LSTM",
+    "overall_auc": 0.7865137525234376,
+    "n_test": 2000,
+    "theta_tercile_boundaries": [
+      1.229078918315989,
+      1.9897290113997983
+    ],
+    "uncontrolled_fine_gaps": {
+      "activity": 0.06082773755931703,
+      "performance": 0.04969234373328757,
+      "speed": 0.08273587805027971,
+      "retry": 0.0666479993167588
+    },
+    "uncontrolled_binary_gaps": {
+      "activity": 0.03590883248583254,
+      "performance": 8.714144420329806e-05,
+      "speed": 0.03764231328003187,
+      "retry": 0.03859119376534248
+    },
+    "controlled_binary_results": {
+      "T1": {
+        "n": 667,
+        "theta_range": [
+          -Infinity,
+          1.229078918315989
+        ],
+        "gaps": {
+          "activity": 0.09616382865398987,
+          "performance": 0.014761886265299506,
+          "speed": 0.014998514396001972,
+          "retry": 0.10548427544443006
+        }
+      },
+      "T2": {
+        "n": 667,
+        "theta_range": [
+          1.229078918315989,
+          1.9897290113997983
+        ],
+        "gaps": {
+          "activity": 0.05674455734559236,
+          "performance": 0.043906516670272344,
+          "speed": 0.0823084513961091,
+          "retry": 0.11554647453131173
+        }
+      },
+      "T3": {
+        "n": 666,
+        "theta_range": [
+          1.9897290113997983,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.060906867119231545,
+          "performance": 0.07316239851249662,
+          "speed": 0.021076456875601446,
+          "retry": 0.06733152678438459
+        }
+      }
+    },
+    "controlled_fine_results": {
+      "T1": {
+        "n": 667,
+        "theta_range": [
+          -Infinity,
+          1.229078918315989
+        ],
+        "gaps": {
+          "activity": 0.23402053455019578,
+          "performance": 0.16568246859356228,
+          "speed": 0.06840912058303372,
+          "retry": 0.10676470588235298
+        }
+      },
+      "T2": {
+        "n": 667,
+        "theta_range": [
+          1.229078918315989,
+          1.9897290113997983
+        ],
+        "gaps": {
+          "activity": 0.15368993135011444,
+          "performance": 0.14356527293714216,
+          "speed": 0.1602198194687967,
+          "retry": 0.16975945017182137
+        }
+      },
+      "T3": {
+        "n": 666,
+        "theta_range": [
+          1.9897290113997983,
+          Infinity
+        ],
+        "gaps": {
+          "activity": 0.12070606147112006,
+          "performance": 0.08702731092436977,
+          "speed": 0.09766494992058905,
+          "retry": 0.10317368875452027
+        }
+      }
+    },
+    "summary": {
+      "activity": {
+        "uncontrolled_binary": 0.03590883248583254,
+        "uncontrolled_fine": 0.06082773755931703,
+        "controlled_mean": 0.07127175103960459,
+        "controlled_per_tercile": {
+          "T1": 0.09616382865398987,
+          "T2": 0.05674455734559236,
+          "T3": 0.060906867119231545
+        },
+        "ratio": 1.9847972241293037,
+        "interpretation": "PERSISTS (amplified in strata)"
+      },
+      "performance": {
+        "uncontrolled_binary": 8.714144420329806e-05,
+        "uncontrolled_fine": 0.04969234373328757,
+        "controlled_mean": 0.04394360048268949,
+        "controlled_per_tercile": {
+          "T1": 0.014761886265299506,
+          "T2": 0.043906516670272344,
+          "T3": 0.07316239851249662
+        },
+        "ratio": 504.2790016214392,
+        "interpretation": "PERSISTS (amplified in strata)"
+      },
+      "speed": {
+        "uncontrolled_binary": 0.03764231328003187,
+        "uncontrolled_fine": 0.08273587805027971,
+        "controlled_mean": 0.0394611408892375,
+        "controlled_per_tercile": {
+          "T1": 0.014998514396001972,
+          "T2": 0.0823084513961091,
+          "T3": 0.021076456875601446
+        },
+        "ratio": 1.0483186991106221,
+        "interpretation": "PERSISTS (real gap)"
+      },
+      "retry": {
+        "uncontrolled_binary": 0.03859119376534248,
+        "uncontrolled_fine": 0.0666479993167588,
+        "controlled_mean": 0.09612075892004213,
+        "controlled_per_tercile": {
+          "T1": 0.10548427544443006,
+          "T2": 0.11554647453131173,
+          "T3": 0.06733152678438459
+        },
+        "ratio": 2.490743341719714,
+        "interpretation": "PERSISTS (amplified in strata)"
+      }
+    }
+  }
+}
